@@ -119,6 +119,7 @@ Notes:
 > [!TIP]
 > One last time: **Check out [🚀 Remote Rocketship](https://remoterocketship.com/?ref=yanirs-established-remote) for tens of thousands of remote job ads from all over the web!** <sup><sub>[affiliate link]</sub><sup>
 
+* [AITraining.jobs](https://aitraining.jobs) - Remote AI training, evaluation, and domain-expert roles across coding, math, law, medicine, finance, and STEM.
 * [Authentic Jobs](https://authenticjobs.com/#onlyremote=1)
 * [FlexJobs](https://www.flexjobs.com/)
 * [NODESK](https://nodesk.co/remote-jobs/)

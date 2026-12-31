@@ -10,4 +10,4 @@ Please use the checklist to verify that the proposed company matches the current
 - [ ] The company has multiple open positions that require programming skills.
 - [ ] The company is hiring globally (i.e., not limited by timezone or to rich countries).
 - [ ] Provide evidence for the above by including the company's LinkedIn page here: `<replace with LinkedIn page link>`.
-- [ ] It is not a job aggregator site
+- [ ] It is not a job aggregator site (ignoring this guideline gets you blocked)
